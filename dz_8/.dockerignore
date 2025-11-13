@@ -1,0 +1,6 @@
+*.csv
+Dockerfile
+.dockerignore
+.git
+.gitignore
+
